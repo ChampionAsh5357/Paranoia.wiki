@@ -28,6 +28,8 @@ runs {
 }
 ...
 ```
+> Note: A list of more specific properties can be found [here](https://github.com/SpongePowered/Mixin/wiki/Mixin-Java-System-Properties)
+
 > Note: Everything within these two blocks should be outside the `buildscript` block.
 
 `${mc_version}` is the current Minecraft version (e.g. `1.16.3`).  
