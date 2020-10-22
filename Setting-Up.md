@@ -13,8 +13,20 @@ repositories {
 ```gradle
 dependencies {
     compileOnly fg.deobf("io.github.championash5357:paranoia:${mc_version}-${mod_version}:api")
-    runtimeOnly fg.deobf("io.github.championash5357:paranoia:${mc_version}-${mod_version}:refmap")
+    runtimeOnly fg.deobf("io.github.championash5357:paranoia:${mc_version}-${mod_version}")
 }
+```
+## Disabling Refmaps in Runs
+```gradle
+...
+runs {
+    client {
+        property 'mixin.env.disableRefMap', 'true'
+        ...
+    }
+    ...
+}
+...
 ```
 > Note: Everything within these two blocks should be outside the `buildscript` block.
 
