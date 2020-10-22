@@ -13,7 +13,7 @@ repositories {
 ```gradle
 dependencies {
     compileOnly fg.deobf("io.github.championash5357:paranoia:${mc_version}-${mod_version}:api")
-    runtimeOnly fg.deobf("io.github.championash5357:paranoia:${mc_version}-${mod_version}")
+    runtimeOnly fg.deobf("io.github.championash5357:paranoia:${mc_version}-${mod_version}:refmap")
 }
 ```
 > Note: Everything within these two blocks should be outside the `buildscript` block.
